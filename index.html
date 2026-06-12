@@ -1,0 +1,523 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Square Cafe &amp; Bakery — Homestyle BBQ, Subs &amp; Fresh-Baked Goods · Lewistown, PA</title>
+  <meta name="description" content="The Square Cafe & Bakery in downtown Lewistown, PA — homestyle smoked BBQ with a different meat every day, homemade subs & entrees, a daily salad bar, and famous whoopie pies. 4.7★ from 168 reviews." />
+  <meta name="theme-color" content="#92400E" />
+
+  <meta property="og:title" content="The Square Cafe & Bakery — Lewistown, PA" />
+  <meta property="og:description" content="Homestyle BBQ, homemade subs & entrees, a daily salad bar, and famous whoopie pies. 4.7★ · 168 reviews." />
+  <meta property="og:type" content="restaurant" />
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            bark:   { DEFAULT: '#92400E', dark: '#6B2E08', deep: '#4A2006' },
+            ember:  { DEFAULT: '#B45309', light: '#D97706' },
+            amber2: { DEFAULT: '#F59E0B', light: '#FBBF24' },
+            cream:  { DEFAULT: '#FEF6E4', deep: '#FBEFD3', card: '#FFFCF6' },
+            cocoa:  '#3B2410',
+          },
+          fontFamily: {
+            display: ['"Playfair Display"', 'Georgia', 'serif'],
+            head:    ['"Bricolage Grotesque"', 'system-ui', 'sans-serif'],
+            body:    ['Karla', 'system-ui', 'sans-serif'],
+          },
+        },
+      },
+    };
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=Karla:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,700;0,800;0,900;1,500&display=swap" rel="stylesheet" />
+
+  <style>
+    html, body { background:#FEF6E4; }
+    body { font-family:'Karla', system-ui, sans-serif; color:#3B2410; -webkit-font-smoothing:antialiased; overflow-x:hidden; }
+
+    .grain::before{
+      content:""; position:fixed; inset:0; pointer-events:none; z-index:1; opacity:.045;
+      background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='3'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+    }
+
+    .reveal{ opacity:0; transform:translateY(28px); transition:opacity .7s cubic-bezier(.2,.7,.2,1), transform .7s cubic-bezier(.2,.7,.2,1); }
+    .reveal.in{ opacity:1; transform:none; }
+
+    .marquee{ display:flex; width:max-content; animation:scroll 28s linear infinite; }
+    @keyframes scroll{ to{ transform:translateX(-50%); } }
+
+    .underline-grow{ background-image:linear-gradient(currentColor,currentColor); background-size:0% 2px; background-repeat:no-repeat; background-position:0 100%; transition:background-size .3s ease; }
+    .underline-grow:hover{ background-size:100% 2px; }
+
+    .hero-veil{ background:linear-gradient(180deg, rgba(59,36,16,.45) 0%, rgba(74,32,6,.40) 40%, rgba(74,32,6,.82) 100%); }
+
+    .btn-pop{ transition:transform .18s ease, background-color .2s ease, box-shadow .18s ease; }
+    .btn-pop:hover{ transform:translateY(-2px); }
+    .btn-pop:active{ transform:translateY(0); }
+
+    .dotline{ flex:1; border-bottom:2px dotted rgba(59,36,16,.25); margin:0 .6rem; transform:translateY(-4px); }
+
+    @media (prefers-reduced-motion: reduce){
+      .marquee{ animation:none; }
+      .reveal{ opacity:1; transform:none; transition:none; }
+      html{ scroll-behavior:auto; }
+    }
+  </style>
+</head>
+
+<body class="grain antialiased">
+
+  <a href="#menu" class="sr-only focus:not-sr-only focus:absolute focus:z-50 focus:top-3 focus:left-3 focus:bg-cocoa focus:text-cream focus:px-4 focus:py-2 focus:rounded-lg">Skip to menu</a>
+
+  <!-- ============ NAV ============ -->
+  <header id="nav" class="fixed top-3 inset-x-3 sm:inset-x-4 z-40 transition-all duration-300">
+    <nav class="max-w-7xl mx-auto flex items-center justify-between gap-4 rounded-2xl bg-cream/90 backdrop-blur-md border border-bark/15 px-4 sm:px-5 py-2.5 shadow-[0_12px_34px_-14px_rgba(74,32,6,.5)]">
+      <a href="#top" class="flex items-center gap-2.5 group" aria-label="The Square Cafe and Bakery home">
+        <span class="grid place-items-center w-10 h-10 rounded-xl bg-bark text-cream font-display font-black text-xl group-hover:bg-ember transition-colors">S</span>
+        <span class="leading-none">
+          <span class="block font-display font-extrabold text-lg text-cocoa">The Square</span>
+          <span class="block font-head font-semibold text-[10px] tracking-[0.25em] uppercase text-bark">Cafe &amp; Bakery</span>
+        </span>
+      </a>
+
+      <div class="hidden md:flex items-center gap-7 font-head font-semibold text-[15px] text-cocoa/80">
+        <a href="#specials" class="underline-grow hover:text-cocoa">Daily BBQ</a>
+        <a href="#menu" class="underline-grow hover:text-cocoa">Menu</a>
+        <a href="#story" class="underline-grow hover:text-cocoa">Bakery</a>
+        <a href="#reviews" class="underline-grow hover:text-cocoa">Reviews</a>
+        <a href="#visit" class="underline-grow hover:text-cocoa">Visit</a>
+      </div>
+
+      <div class="flex items-center gap-2">
+        <a href="tel:+17173634149" class="hidden sm:inline-flex items-center gap-2 font-head font-bold text-sm text-cocoa hover:text-bark transition-colors cursor-pointer">
+          <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          (717) 363-4149
+        </a>
+        <a href="https://thesquarecafelewistown.com/wp-content/uploads/2025/06/menu-square-cafe-optimized-2025.pdf" target="_blank" rel="noopener" class="btn-pop inline-flex items-center gap-2 rounded-xl bg-bark text-cream font-head font-bold text-sm px-4 py-2.5 cursor-pointer hover:bg-ember">
+          View Menu
+        </a>
+        <button id="burger" class="md:hidden grid place-items-center w-10 h-10 rounded-xl border border-bark/20 text-cocoa cursor-pointer" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu">
+          <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+        </button>
+      </div>
+    </nav>
+
+    <div id="mobile-menu" class="md:hidden hidden mt-2 max-w-7xl mx-auto rounded-2xl bg-cream border border-bark/15 p-4 shadow-xl">
+      <div class="flex flex-col font-head font-semibold text-lg text-cocoa divide-y divide-bark/10">
+        <a href="#specials" class="py-3 cursor-pointer">Daily BBQ</a>
+        <a href="#menu" class="py-3 cursor-pointer">Menu</a>
+        <a href="#story" class="py-3 cursor-pointer">Bakery</a>
+        <a href="#reviews" class="py-3 cursor-pointer">Reviews</a>
+        <a href="#visit" class="py-3 cursor-pointer">Visit</a>
+        <a href="tel:+17173634149" class="py-3 text-bark cursor-pointer">Call (717) 363-4149</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- ============ HERO ============ -->
+  <section id="top" class="relative min-h-[100svh] flex items-center overflow-hidden text-cream">
+    <video class="absolute inset-0 w-full h-full object-cover" autoplay muted loop playsinline aria-hidden="true">
+      <source src="assets/hero-ribs.mp4" type="video/mp4" />
+    </video>
+    <div class="absolute inset-0 hero-veil"></div>
+
+    <div class="relative z-10 max-w-7xl mx-auto w-full px-5 sm:px-8 pt-28 pb-16">
+      <div class="max-w-3xl">
+        <span class="inline-flex items-center gap-2 rounded-full bg-cream/15 backdrop-blur border border-cream/25 font-head font-bold text-xs sm:text-sm uppercase tracking-widest px-4 py-1.5 mb-6">
+          <span class="text-amber2-light">★ 4.7</span><span class="text-cream/80">· Downtown Lewistown, PA</span>
+        </span>
+
+        <h1 class="font-display font-black leading-[0.95] tracking-tight text-[clamp(2.8rem,9vw,7rem)] drop-shadow-[0_4px_18px_rgba(0,0,0,.4)]">
+          Slow-smoked.<br/>
+          <span class="italic text-amber2-light">Homemade.</span><br/>
+          Fresh-baked.
+        </h1>
+
+        <p class="mt-6 text-lg sm:text-2xl font-body text-cream/90 max-w-xl">
+          A downtown cafe &amp; bakery serving homestyle BBQ — a different smoked meat every day — alongside homemade subs, a daily salad bar, and our famous whoopie pies.
+        </p>
+
+        <div class="mt-9 flex flex-wrap items-center gap-3.5">
+          <a href="#specials" class="btn-pop inline-flex items-center gap-2 rounded-xl bg-ember text-cream font-head font-extrabold text-lg px-7 py-4 cursor-pointer hover:bg-ember-light shadow-[0_14px_0_-2px_#6B2E08]">
+            Today's Smoke
+            <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </a>
+          <a href="#visit" class="btn-pop inline-flex items-center gap-2 rounded-xl bg-cream/10 backdrop-blur border-2 border-cream/40 text-cream font-head font-bold text-lg px-7 py-4 cursor-pointer hover:bg-cream/20">
+            Get Directions
+          </a>
+        </div>
+
+        <dl class="mt-12 flex flex-wrap gap-x-9 gap-y-4 font-head">
+          <div><dt class="text-cream/60 text-xs uppercase tracking-widest">Rating</dt><dd class="text-2xl font-extrabold">4.7 ★ · 168</dd></div>
+          <div><dt class="text-cream/60 text-xs uppercase tracking-widest">Per person</dt><dd class="text-2xl font-extrabold">$1–20</dd></div>
+          <div><dt class="text-cream/60 text-xs uppercase tracking-widest">Open</dt><dd class="text-2xl font-extrabold text-amber2-light">11 AM – 8 PM</dd></div>
+        </dl>
+      </div>
+    </div>
+
+    <a href="#ticker" class="absolute bottom-5 left-1/2 -translate-x-1/2 z-10 text-cream/70 hover:text-cream transition-colors hidden sm:block" aria-label="Scroll down">
+      <svg class="w-7 h-7 animate-bounce" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M6 13l6 6 6-6"/></svg>
+    </a>
+  </section>
+
+  <!-- ============ TICKER ============ -->
+  <div id="ticker" class="relative z-10 bg-cocoa text-cream py-3.5 border-y-4 border-ember overflow-hidden select-none">
+    <div class="marquee font-display italic font-bold text-xl sm:text-2xl whitespace-nowrap">
+      <span class="flex">
+        <span class="px-6">Smoked BBQ</span><span class="px-6 text-amber2">•</span>
+        <span class="px-6">Homemade Subs</span><span class="px-6 text-amber2">•</span>
+        <span class="px-6">Daily Salad Bar</span><span class="px-6 text-amber2">•</span>
+        <span class="px-6">Famous Whoopie Pies</span><span class="px-6 text-amber2">•</span>
+        <span class="px-6">Fresh Baked Bread</span><span class="px-6 text-amber2">•</span>
+        <span class="px-6">Dine-In · Takeout · Delivery</span><span class="px-6 text-amber2">•</span>
+      </span>
+      <span class="flex" aria-hidden="true">
+        <span class="px-6">Smoked BBQ</span><span class="px-6 text-amber2">•</span>
+        <span class="px-6">Homemade Subs</span><span class="px-6 text-amber2">•</span>
+        <span class="px-6">Daily Salad Bar</span><span class="px-6 text-amber2">•</span>
+        <span class="px-6">Famous Whoopie Pies</span><span class="px-6 text-amber2">•</span>
+        <span class="px-6">Fresh Baked Bread</span><span class="px-6 text-amber2">•</span>
+        <span class="px-6">Dine-In · Takeout · Delivery</span><span class="px-6 text-amber2">•</span>
+      </span>
+    </div>
+  </div>
+
+  <!-- ============ DAILY SMOKED MEATS ============ -->
+  <section id="specials" class="relative bg-bark text-cream py-20 sm:py-28 scroll-mt-20">
+    <div class="max-w-7xl mx-auto px-5 sm:px-8">
+      <div class="reveal text-center max-w-2xl mx-auto mb-14">
+        <p class="font-head font-bold uppercase tracking-[0.2em] text-amber2-light text-sm mb-3">Straight off the smoker</p>
+        <h2 class="font-display font-black text-[clamp(2.4rem,6vw,4.5rem)] leading-[0.95]">A Different Smoke <span class="italic text-amber2-light">Every Day</span></h2>
+        <p class="mt-5 text-cream/75 text-lg">We fire up the smoker fresh each morning. Here's what's on — pair it with our homemade sides while it lasts.</p>
+      </div>
+
+      <div class="reveal grid gap-4 sm:grid-cols-2 lg:grid-cols-5">
+        <!-- Mon -->
+        <article class="group rounded-3xl bg-cream/5 border border-cream/15 p-6 hover:bg-cream/10 hover:-translate-y-1 transition-all duration-200">
+          <p class="font-head font-bold uppercase tracking-widest text-amber2-light text-xs">Monday</p>
+          <h3 class="font-display font-extrabold text-2xl mt-2">Chicken Quarter</h3>
+          <p class="text-cream/65 text-sm mt-2">With Mac &amp; Cheese and Mashed Potatoes.</p>
+        </article>
+        <!-- Tue -->
+        <article class="group rounded-3xl bg-cream/5 border border-cream/15 p-6 hover:bg-cream/10 hover:-translate-y-1 transition-all duration-200">
+          <p class="font-head font-bold uppercase tracking-widest text-amber2-light text-xs">Tuesday</p>
+          <h3 class="font-display font-extrabold text-2xl mt-2">Hot Sausage</h3>
+          <p class="text-cream/65 text-sm mt-2">Served with Cheesy Potatoes.</p>
+        </article>
+        <!-- Wed -->
+        <article class="group rounded-3xl bg-amber2 text-cocoa border border-amber2 p-6 hover:-translate-y-1 transition-all duration-200 shadow-[0_18px_40px_-18px_rgba(0,0,0,.6)]">
+          <p class="font-head font-bold uppercase tracking-widest text-bark text-xs">Wednesday</p>
+          <h3 class="font-display font-extrabold text-2xl mt-2">Beef Brisket</h3>
+          <p class="text-cocoa/70 text-sm mt-2">With Mashed Potatoes. Also: Tex-Mex Chicken Salad.</p>
+        </article>
+        <!-- Thu -->
+        <article class="group rounded-3xl bg-cream/5 border border-cream/15 p-6 hover:bg-cream/10 hover:-translate-y-1 transition-all duration-200">
+          <p class="font-head font-bold uppercase tracking-widest text-amber2-light text-xs">Thursday</p>
+          <h3 class="font-display font-extrabold text-2xl mt-2">Smoked Wings</h3>
+          <p class="text-cream/65 text-sm mt-2">Plus Beef &amp; Noodles and Cheesy Potatoes.</p>
+        </article>
+        <!-- Fri -->
+        <article class="group rounded-3xl bg-ember text-cream border border-ember p-6 hover:-translate-y-1 transition-all duration-200 shadow-[0_18px_40px_-18px_rgba(0,0,0,.6)]">
+          <p class="font-head font-bold uppercase tracking-widest text-amber2-light text-xs">Friday</p>
+          <h3 class="font-display font-extrabold text-2xl mt-2">Smoked Ribs</h3>
+          <p class="text-cream/80 text-sm mt-2">With Baked Potatoes &amp; Mac &amp; Cheese. The weekend starts here.</p>
+        </article>
+      </div>
+      <p class="reveal text-center text-cream/55 text-sm mt-8">Baked beans served daily · Salad bar available every day · Specials may vary — call <a href="tel:+17173634149" class="underline-grow text-amber2-light font-semibold cursor-pointer">(717) 363-4149</a> to confirm.</p>
+    </div>
+  </section>
+
+  <!-- ============ MENU ============ -->
+  <section id="menu" class="relative bg-cream py-20 sm:py-28 scroll-mt-20">
+    <div class="max-w-6xl mx-auto px-5 sm:px-8">
+      <div class="reveal flex flex-wrap items-end justify-between gap-6 mb-12">
+        <div>
+          <p class="font-head font-bold uppercase tracking-[0.2em] text-ember text-sm mb-3">From our kitchen</p>
+          <h2 class="font-display font-black text-[clamp(2.6rem,7vw,5rem)] leading-[0.92] text-cocoa">The Menu</h2>
+        </div>
+        <a href="https://thesquarecafelewistown.com/wp-content/uploads/2025/06/menu-square-cafe-optimized-2025.pdf" target="_blank" rel="noopener" class="btn-pop inline-flex items-center gap-2 rounded-xl bg-bark text-cream font-head font-extrabold px-6 py-3.5 cursor-pointer hover:bg-ember">
+          Full menu (PDF)
+          <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg>
+        </a>
+      </div>
+
+      <div class="grid gap-x-12 gap-y-12 md:grid-cols-2">
+        <!-- Subs -->
+        <div class="reveal">
+          <div class="flex items-center gap-3 mb-5">
+            <h3 class="font-display font-extrabold text-2xl text-bark">Homemade Subs</h3>
+            <span class="font-head text-xs font-bold uppercase tracking-wide text-ember bg-ember/10 rounded-full px-3 py-1">6" or 12"</span>
+          </div>
+          <ul class="space-y-3.5 font-body text-cocoa/85">
+            <li class="flex items-baseline"><span class="font-semibold">Italian</span><span class="dotline"></span><span class="text-cocoa/55 text-sm">classic</span></li>
+            <li class="flex items-baseline"><span class="font-semibold">Italian Turkey</span><span class="dotline"></span><span class="text-cocoa/55 text-sm">lighter pick</span></li>
+            <li class="flex items-baseline"><span class="font-semibold">Ham</span><span class="dotline"></span><span class="text-cocoa/55 text-sm">deli-style</span></li>
+            <li class="flex items-baseline"><span class="font-semibold">Turkey</span><span class="dotline"></span><span class="text-cocoa/55 text-sm">deli-style</span></li>
+            <li class="flex items-baseline"><span class="font-semibold">Roast Beef</span><span class="dotline"></span><span class="text-cocoa/55 text-sm">hearty</span></li>
+            <li class="flex items-baseline"><span class="font-semibold">Pulled Chicken</span><span class="dotline"></span><span class="text-cocoa/55 text-sm">house favorite</span></li>
+            <li class="flex items-baseline"><span class="font-semibold">Pulled Pork</span><span class="dotline"></span><span class="text-cocoa/55 text-sm">smoked &amp; tender</span></li>
+          </ul>
+        </div>
+
+        <!-- Homemade Sides -->
+        <div class="reveal" style="transition-delay:.07s">
+          <h3 class="font-display font-extrabold text-2xl text-bark mb-5">Homemade Sides</h3>
+          <ul class="space-y-3.5 font-body text-cocoa/85">
+            <li class="flex items-baseline"><span class="font-semibold">Mac &amp; Cheese</span><span class="dotline"></span><span class="text-cocoa/55 text-sm">fan favorite</span></li>
+            <li class="flex items-baseline"><span class="font-semibold">Mashed Potatoes</span><span class="dotline"></span></li>
+            <li class="flex items-baseline"><span class="font-semibold">Cheesy Potatoes</span><span class="dotline"></span></li>
+            <li class="flex items-baseline"><span class="font-semibold">Baked Potatoes</span><span class="dotline"></span><span class="text-cocoa/55 text-sm">Fridays</span></li>
+            <li class="flex items-baseline"><span class="font-semibold">Baked Beans</span><span class="dotline"></span><span class="text-cocoa/55 text-sm">daily</span></li>
+            <li class="flex items-baseline"><span class="font-semibold">Broccoli Salad</span><span class="dotline"></span></li>
+            <li class="flex items-baseline"><span class="font-semibold">Coleslaw</span><span class="dotline"></span></li>
+          </ul>
+        </div>
+
+        <!-- Salads & Salad Bar -->
+        <div class="reveal" style="transition-delay:.1s">
+          <div class="flex items-center gap-3 mb-5">
+            <h3 class="font-display font-extrabold text-2xl text-bark">Salads</h3>
+            <span class="font-head text-xs font-bold uppercase tracking-wide text-green-700 bg-green-700/10 rounded-full px-3 py-1">Salad bar daily</span>
+          </div>
+          <ul class="space-y-3.5 font-body text-cocoa/85">
+            <li class="flex items-baseline"><span class="font-semibold">Macaroni Salad</span><span class="dotline"></span></li>
+            <li class="flex items-baseline"><span class="font-semibold">Potato Salad</span><span class="dotline"></span></li>
+            <li class="flex items-baseline"><span class="font-semibold">Ham Salad</span><span class="dotline"></span></li>
+            <li class="flex items-baseline"><span class="font-semibold">Chicken Salad</span><span class="dotline"></span></li>
+            <li class="flex items-baseline"><span class="font-semibold">Tex-Mex Chicken Salad</span><span class="dotline"></span><span class="text-cocoa/55 text-sm">Wednesdays</span></li>
+          </ul>
+        </div>
+
+        <!-- Entrees & Bakery -->
+        <div class="reveal" style="transition-delay:.14s">
+          <h3 class="font-display font-extrabold text-2xl text-bark mb-5">Entrées &amp; Bakery</h3>
+          <ul class="space-y-3.5 font-body text-cocoa/85">
+            <li class="flex items-baseline"><span class="font-semibold">Meatloaf Sandwich</span><span class="dotline"></span><span class="text-cocoa/55 text-sm">Mondays</span></li>
+            <li class="flex items-baseline"><span class="font-semibold">Chicken Lasagna</span><span class="dotline"></span><span class="text-cocoa/55 text-sm">Tuesdays</span></li>
+            <li class="flex items-baseline"><span class="font-semibold">Beef &amp; Noodles</span><span class="dotline"></span><span class="text-cocoa/55 text-sm">Thursdays</span></li>
+            <li class="flex items-baseline"><span class="font-semibold">Whoopie Pies <span class="ml-1 align-middle text-[10px] font-bold uppercase bg-amber2 text-cocoa rounded px-1.5 py-0.5">Famous</span></span><span class="dotline"></span></li>
+            <li class="flex items-baseline"><span class="font-semibold">Fresh-Baked Bread</span><span class="dotline"></span></li>
+            <li class="flex items-baseline"><span class="font-semibold">Select Baked Goods</span><span class="dotline"></span><span class="text-cocoa/55 text-sm">rotating</span></li>
+          </ul>
+        </div>
+      </div>
+
+      <p class="reveal mt-12 text-center text-cocoa/55 text-sm italic">Menu reflects daily specials &amp; regular offerings. Prices range $1–20 — see the full PDF menu or call for today's lineup.</p>
+    </div>
+  </section>
+
+  <!-- ============ STORY / BAKERY ============ -->
+  <section id="story" class="relative bg-cream-deep py-20 sm:py-28">
+    <div class="max-w-7xl mx-auto px-5 sm:px-8 grid lg:grid-cols-2 gap-12 lg:gap-16 items-center">
+      <div class="reveal">
+        <p class="font-head font-bold uppercase tracking-[0.2em] text-ember text-sm mb-3">Made from scratch</p>
+        <h2 class="font-display font-black text-[clamp(2.4rem,6vw,4.2rem)] leading-[0.95] text-cocoa">Homestyle cooking &amp; a <span class="italic text-bark">bakery</span> worth the trip.</h2>
+        <p class="mt-6 text-lg text-cocoa/75 max-w-xl">
+          Tucked into downtown Lewistown, The Square Cafe &amp; Bakery is a clean, bright, welcoming spot that locals have loved for years. Everything is fresh and homemade — from slow-smoked BBQ and hearty subs to a salad bar that's stocked daily.
+        </p>
+        <p class="mt-4 text-lg text-cocoa/75 max-w-xl">
+          And don't leave without dessert. Our whoopie pies are the stuff of legend — we once baked over <strong class="text-bark">270 of them</strong> for a single team order, every one made by hand.
+        </p>
+        <div class="mt-8 flex flex-wrap gap-3">
+          <a href="#visit" class="btn-pop inline-flex items-center gap-2 rounded-xl bg-bark text-cream font-head font-extrabold px-6 py-3.5 cursor-pointer hover:bg-ember">Plan a Visit</a>
+          <a href="tel:+17173634149" class="btn-pop inline-flex items-center gap-2 rounded-xl bg-white border-2 border-bark/20 text-cocoa font-head font-bold px-6 py-3.5 cursor-pointer hover:border-bark/40">Order Catering</a>
+        </div>
+      </div>
+
+      <div class="reveal grid grid-cols-2 gap-4">
+        <div class="rounded-3xl bg-bark text-cream p-7 flex flex-col justify-between min-h-[180px]">
+          <svg class="w-8 h-8 text-amber2-light" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3c4 0 7 2.5 7 6 0 2-1 3.5-2 4.5V19a2 2 0 0 1-2 2H9a2 2 0 0 1-2-2v-5.5C6 12.5 5 11 5 9c0-3.5 3-6 7-6z"/><path d="M9 21v-3M15 21v-3"/></svg>
+          <div><p class="font-display font-black text-4xl">Daily</p><p class="font-head text-cream/70 mt-1">fresh salad bar</p></div>
+        </div>
+        <div class="rounded-3xl bg-amber2 text-cocoa p-7 flex flex-col justify-between min-h-[180px] mt-8">
+          <svg class="w-8 h-8 text-bark" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 13h16l-1.5 7a1 1 0 0 1-1 1H6.5a1 1 0 0 1-1-1L4 13z"/><path d="M4 13a8 8 0 0 1 16 0"/><path d="M9 8c0-1 .5-2 1.5-2.5M14 8c0-1 .5-2 1.5-2.5"/></svg>
+          <div><p class="font-display font-black text-4xl">270+</p><p class="font-head text-cocoa/70 mt-1">whoopie pies, one order</p></div>
+        </div>
+        <div class="rounded-3xl bg-white border border-bark/15 p-7 flex flex-col justify-between min-h-[180px] -mt-4">
+          <svg class="w-8 h-8 text-ember" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 17.8 5.8 21l1.2-6.9-5-4.8 6.9-.9L12 2l3.1 6.3 6.9.9-5 4.8L18.2 21z"/></svg>
+          <div><p class="font-display font-black text-4xl text-bark">4.7★</p><p class="font-head text-cocoa/60 mt-1">from 168 reviews</p></div>
+        </div>
+        <div class="rounded-3xl bg-cocoa text-cream p-7 flex flex-col justify-between min-h-[180px] mt-4">
+          <svg class="w-8 h-8 text-amber2-light" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 2v4M10 2v4M14 2v4M5 8h10v6a5 5 0 0 1-10 0z" /><path d="M15 9h2a2 2 0 0 1 0 4h-2"/></svg>
+          <div><p class="font-display font-black text-4xl">5</p><p class="font-head text-cream/70 mt-1">smoked meats a week</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ REVIEWS ============ -->
+  <section id="reviews" class="relative bg-cream py-20 sm:py-28 scroll-mt-20">
+    <div class="max-w-7xl mx-auto px-5 sm:px-8">
+      <div class="reveal text-center max-w-2xl mx-auto mb-12">
+        <p class="font-head font-bold uppercase tracking-[0.2em] text-ember text-sm mb-3">Neighbors agree</p>
+        <h2 class="font-display font-black text-[clamp(2.4rem,6vw,4.5rem)] leading-[0.95] text-cocoa">"Great fresh homemade food."</h2>
+        <div class="mt-5 inline-flex items-center gap-3">
+          <div class="flex text-amber2" aria-label="4.7 out of 5 stars">
+            <svg class="w-5 h-5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3 6.3 6.9.9-5 4.8 1.2 6.9L12 17.8 5.9 21l1.2-6.9-5-4.8 6.9-.9z"/></svg>
+            <svg class="w-5 h-5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3 6.3 6.9.9-5 4.8 1.2 6.9L12 17.8 5.9 21l1.2-6.9-5-4.8 6.9-.9z"/></svg>
+            <svg class="w-5 h-5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3 6.3 6.9.9-5 4.8 1.2 6.9L12 17.8 5.9 21l1.2-6.9-5-4.8 6.9-.9z"/></svg>
+            <svg class="w-5 h-5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3 6.3 6.9.9-5 4.8 1.2 6.9L12 17.8 5.9 21l1.2-6.9-5-4.8 6.9-.9z"/></svg>
+            <svg class="w-5 h-5 text-amber2/40" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3 6.3 6.9.9-5 4.8 1.2 6.9L12 17.8 5.9 21l1.2-6.9-5-4.8 6.9-.9z"/></svg>
+          </div>
+          <span class="font-head font-semibold text-cocoa/70">4.7 · Google · 168 reviews</span>
+        </div>
+      </div>
+
+      <div class="grid gap-6 md:grid-cols-3">
+        <figure class="reveal rounded-3xl bg-white border border-bark/12 p-7 flex flex-col shadow-[0_18px_40px_-26px_rgba(74,32,6,.5)]">
+          <div class="flex text-amber2 mb-4" aria-hidden="true">
+            <svg class="w-4 h-4" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 6.3 6.9.9-5 4.8 1.2 6.9L12 17.8 5.9 21l1.2-6.9-5-4.8 6.9-.9z"/></svg><svg class="w-4 h-4" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 6.3 6.9.9-5 4.8 1.2 6.9L12 17.8 5.9 21l1.2-6.9-5-4.8 6.9-.9z"/></svg><svg class="w-4 h-4" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 6.3 6.9.9-5 4.8 1.2 6.9L12 17.8 5.9 21l1.2-6.9-5-4.8 6.9-.9z"/></svg><svg class="w-4 h-4" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 6.3 6.9.9-5 4.8 1.2 6.9L12 17.8 5.9 21l1.2-6.9-5-4.8 6.9-.9z"/></svg><svg class="w-4 h-4" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 6.3 6.9.9-5 4.8 1.2 6.9L12 17.8 5.9 21l1.2-6.9-5-4.8 6.9-.9z"/></svg>
+          </div>
+          <blockquote class="font-body text-lg text-cocoa/85 flex-1">"So grateful for the incredible effort that went into making more than 270 whoopie pies for our team! Every single one was beautifully made and delicious — a huge hit that brightened everyone's day."</blockquote>
+          <figcaption class="mt-5 flex items-center gap-3">
+            <span class="grid place-items-center w-10 h-10 rounded-full bg-bark text-cream font-head font-bold">LP</span>
+            <span><span class="block font-head font-bold text-cocoa">Leigh Phillips</span><span class="block text-cocoa/55 text-sm">Catering order · 9 reviews</span></span>
+          </figcaption>
+        </figure>
+
+        <figure class="reveal rounded-3xl bg-bark text-cream p-7 flex flex-col" style="transition-delay:.07s">
+          <div class="flex text-amber2-light mb-4" aria-hidden="true">
+            <svg class="w-4 h-4" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 6.3 6.9.9-5 4.8 1.2 6.9L12 17.8 5.9 21l1.2-6.9-5-4.8 6.9-.9z"/></svg><svg class="w-4 h-4" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 6.3 6.9.9-5 4.8 1.2 6.9L12 17.8 5.9 21l1.2-6.9-5-4.8 6.9-.9z"/></svg><svg class="w-4 h-4" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 6.3 6.9.9-5 4.8 1.2 6.9L12 17.8 5.9 21l1.2-6.9-5-4.8 6.9-.9z"/></svg><svg class="w-4 h-4" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 6.3 6.9.9-5 4.8 1.2 6.9L12 17.8 5.9 21l1.2-6.9-5-4.8 6.9-.9z"/></svg><svg class="w-4 h-4" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 6.3 6.9.9-5 4.8 1.2 6.9L12 17.8 5.9 21l1.2-6.9-5-4.8 6.9-.9z"/></svg>
+          </div>
+          <blockquote class="font-body text-lg text-cream/90 flex-1">"I love this place! Been coming for almost a year. Everything about it is top quality. The establishment itself is clean and inviting — well lit with ample seating."</blockquote>
+          <figcaption class="mt-5 flex items-center gap-3">
+            <span class="grid place-items-center w-10 h-10 rounded-full bg-amber2 text-cocoa font-head font-bold">R</span>
+            <span><span class="block font-head font-bold text-cream">Regular Guest</span><span class="block text-cream/55 text-sm">11 reviews</span></span>
+          </figcaption>
+        </figure>
+
+        <figure class="reveal rounded-3xl bg-white border border-bark/12 p-7 flex flex-col shadow-[0_18px_40px_-26px_rgba(74,32,6,.5)]" style="transition-delay:.14s">
+          <div class="flex text-amber2 mb-4" aria-hidden="true">
+            <svg class="w-4 h-4" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 6.3 6.9.9-5 4.8 1.2 6.9L12 17.8 5.9 21l1.2-6.9-5-4.8 6.9-.9z"/></svg><svg class="w-4 h-4" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 6.3 6.9.9-5 4.8 1.2 6.9L12 17.8 5.9 21l1.2-6.9-5-4.8 6.9-.9z"/></svg><svg class="w-4 h-4" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 6.3 6.9.9-5 4.8 1.2 6.9L12 17.8 5.9 21l1.2-6.9-5-4.8 6.9-.9z"/></svg><svg class="w-4 h-4" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 6.3 6.9.9-5 4.8 1.2 6.9L12 17.8 5.9 21l1.2-6.9-5-4.8 6.9-.9z"/></svg><svg class="w-4 h-4" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 6.3 6.9.9-5 4.8 1.2 6.9L12 17.8 5.9 21l1.2-6.9-5-4.8 6.9-.9z"/></svg>
+          </div>
+          <blockquote class="font-body text-lg text-cocoa/85 flex-1">"Tasty food. If you like baked goods, try their whoopie pies and bread."</blockquote>
+          <figcaption class="mt-5 flex items-center gap-3">
+            <span class="grid place-items-center w-10 h-10 rounded-full bg-ember text-cream font-head font-bold">MS</span>
+            <span><span class="block font-head font-bold text-cocoa">Michael Sargent</span><span class="block text-cocoa/55 text-sm">Local Guide · 270 reviews</span></span>
+          </figcaption>
+        </figure>
+      </div>
+
+      <p class="reveal mt-8 text-center"><a href="https://www.google.com/search?q=The+Square+Cafe+and+Bakery+Lewistown+reviews" target="_blank" rel="noopener" class="font-head font-bold text-ember underline-grow cursor-pointer">Read all 168 reviews →</a></p>
+    </div>
+  </section>
+
+  <!-- ============ VISIT ============ -->
+  <section id="visit" class="relative bg-cocoa text-cream py-20 sm:py-28 scroll-mt-16">
+    <div class="max-w-7xl mx-auto px-5 sm:px-8 grid lg:grid-cols-2 gap-12 items-center">
+      <div class="reveal">
+        <p class="font-head font-bold uppercase tracking-[0.2em] text-amber2-light text-sm mb-3">Find us</p>
+        <h2 class="font-display font-black text-[clamp(2.6rem,7vw,5rem)] leading-[0.92]">On the <span class="italic text-amber2-light">Square</span>.</h2>
+
+        <dl class="mt-9 space-y-6">
+          <div class="flex items-start gap-4">
+            <span class="grid place-items-center w-11 h-11 rounded-xl bg-cream/10 text-amber2-light shrink-0"><svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></span>
+            <div><dt class="font-head font-bold text-lg">Address</dt><dd class="text-cream/75">10 W Market St, Lewistown, PA 17044</dd></div>
+          </div>
+          <div class="flex items-start gap-4">
+            <span class="grid place-items-center w-11 h-11 rounded-xl bg-cream/10 text-amber2-light shrink-0"><svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span>
+            <div><dt class="font-head font-bold text-lg">Hours</dt><dd class="text-cream/75">Mon–Fri · 11 AM – 8 PM · <span class="text-cream/55">call to confirm weekend &amp; holiday hours</span></dd></div>
+          </div>
+          <div class="flex items-start gap-4">
+            <span class="grid place-items-center w-11 h-11 rounded-xl bg-cream/10 text-amber2-light shrink-0"><svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg></span>
+            <div><dt class="font-head font-bold text-lg">Phone</dt><dd><a href="tel:+17173634149" class="text-cream/75 hover:text-amber2-light transition-colors cursor-pointer">(717) 363-4149</a></dd></div>
+          </div>
+          <div class="flex items-start gap-4">
+            <span class="grid place-items-center w-11 h-11 rounded-xl bg-cream/10 text-amber2-light shrink-0"><svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12h20M12 2a15 15 0 0 1 0 20M12 2a15 15 0 0 0 0 20"/><circle cx="12" cy="12" r="10"/></svg></span>
+            <div><dt class="font-head font-bold text-lg">Online</dt><dd><a href="https://thesquarecafelewistown.com" target="_blank" rel="noopener" class="text-cream/75 hover:text-amber2-light transition-colors cursor-pointer">thesquarecafelewistown.com</a></dd></div>
+          </div>
+        </dl>
+
+        <div class="mt-9 flex flex-wrap gap-3">
+          <a href="https://www.google.com/maps/dir/?api=1&destination=10+W+Market+St+Lewistown+PA+17044" target="_blank" rel="noopener" class="btn-pop inline-flex items-center gap-2 rounded-xl bg-amber2 text-cocoa font-head font-extrabold px-6 py-3.5 cursor-pointer hover:bg-amber2-light">Get Directions</a>
+          <a href="tel:+17173634149" class="btn-pop inline-flex items-center gap-2 rounded-xl bg-cream/10 border-2 border-cream/30 text-cream font-head font-bold px-6 py-3.5 cursor-pointer hover:bg-cream/20">Call to Order</a>
+        </div>
+
+        <div class="mt-9 flex flex-wrap gap-2.5">
+          <span class="font-head font-semibold text-sm rounded-full bg-cream/10 border border-cream/20 px-4 py-2">Dine-in</span>
+          <span class="font-head font-semibold text-sm rounded-full bg-cream/10 border border-cream/20 px-4 py-2">Takeout</span>
+          <span class="font-head font-semibold text-sm rounded-full bg-cream/10 border border-cream/20 px-4 py-2">Delivery</span>
+          <span class="font-head font-semibold text-sm rounded-full bg-cream/10 border border-cream/20 px-4 py-2">Catering</span>
+        </div>
+      </div>
+
+      <div class="reveal rounded-3xl overflow-hidden border-4 border-cream/15 shadow-2xl aspect-[4/3] lg:aspect-auto lg:h-[480px]">
+        <iframe
+          title="Map to The Square Cafe and Bakery, 10 W Market St, Lewistown PA"
+          class="w-full h-full"
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"
+          src="https://www.google.com/maps?q=10+W+Market+St+Lewistown+PA+17044&output=embed">
+        </iframe>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FINAL CTA ============ -->
+  <section class="relative bg-ember text-cream py-20 sm:py-24 overflow-hidden">
+    <div class="max-w-4xl mx-auto px-5 sm:px-8 text-center reveal">
+      <h2 class="font-display font-black text-[clamp(2.6rem,8vw,5.5rem)] leading-[0.92] drop-shadow-[0_4px_14px_rgba(0,0,0,.25)]">Come hungry.<br/>Leave with <span class="italic text-amber2-light">whoopie pies</span>.</h2>
+      <p class="mt-5 text-xl text-cream/90 max-w-xl mx-auto">Fresh, homemade, and made on the Square in Lewistown. We'll see you soon.</p>
+      <div class="mt-9 flex flex-wrap justify-center gap-3.5">
+        <a href="https://thesquarecafelewistown.com/wp-content/uploads/2025/06/menu-square-cafe-optimized-2025.pdf" target="_blank" rel="noopener" class="btn-pop inline-flex items-center gap-2 rounded-xl bg-cocoa text-cream font-head font-extrabold text-lg px-8 py-4 cursor-pointer hover:bg-bark-deep shadow-[0_12px_0_-2px_#4A2006]">See the Menu</a>
+        <a href="tel:+17173634149" class="btn-pop inline-flex items-center gap-2 rounded-xl bg-cream text-cocoa font-head font-extrabold text-lg px-8 py-4 cursor-pointer hover:bg-cream-deep">Call (717) 363-4149</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="bg-cocoa text-cream/80 pt-14 pb-10">
+    <div class="max-w-7xl mx-auto px-5 sm:px-8">
+      <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-8 border-b border-cream/10 pb-10">
+        <div>
+          <a href="#top" class="flex items-center gap-2.5 mb-3 w-max" aria-label="The Square Cafe and Bakery home">
+            <span class="grid place-items-center w-9 h-9 rounded-lg bg-bark text-cream font-display font-black">S</span>
+            <span class="font-display font-extrabold text-xl text-cream">The Square <span class="text-amber2">Cafe &amp; Bakery</span></span>
+          </a>
+          <p class="text-sm text-cream/60 max-w-sm">Homestyle BBQ, homemade subs &amp; entrées, a daily salad bar, and fresh-baked goods in downtown Lewistown, PA.</p>
+        </div>
+        <nav class="flex flex-wrap gap-x-8 gap-y-3 font-head font-semibold text-sm" aria-label="Footer">
+          <a href="#specials" class="hover:text-amber2 transition-colors cursor-pointer">Daily BBQ</a>
+          <a href="#menu" class="hover:text-amber2 transition-colors cursor-pointer">Menu</a>
+          <a href="#reviews" class="hover:text-amber2 transition-colors cursor-pointer">Reviews</a>
+          <a href="#visit" class="hover:text-amber2 transition-colors cursor-pointer">Visit</a>
+          <a href="https://thesquarecafelewistown.com" target="_blank" rel="noopener" class="hover:text-amber2 transition-colors cursor-pointer">Website</a>
+        </nav>
+      </div>
+      <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3 pt-8 text-sm text-cream/50">
+        <p>10 W Market St, Lewistown, PA 17044 · (717) 363-4149</p>
+        <p>© <span id="year"></span> The Square Cafe &amp; Bakery. Fresh &amp; homemade.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    const burger = document.getElementById('burger');
+    const menu = document.getElementById('mobile-menu');
+    burger.addEventListener('click', () => {
+      const open = menu.classList.toggle('hidden') === false;
+      burger.setAttribute('aria-expanded', String(open));
+    });
+    menu.querySelectorAll('a').forEach(a => a.addEventListener('click', () => {
+      menu.classList.add('hidden');
+      burger.setAttribute('aria-expanded', 'false');
+    }));
+
+    const nav = document.getElementById('nav');
+    window.addEventListener('scroll', () => nav.classList.toggle('top-1', window.scrollY > 20), { passive: true });
+
+    const io = new IntersectionObserver((entries) => {
+      entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
+    }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+    document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+  </script>
+</body>
+</html>
